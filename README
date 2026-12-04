@@ -1,0 +1,27 @@
+# Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions
+
+## What this dataset is
+
+BIDS (raw) neurophysiology dataset: Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions. This deposit contains 10 participant(s); task(s): 3fp1, 3fp2, 3fp3, exp1, exp2, exp3, flp1, flp2, flp3, ppp1, ppp2, ppp3, prp1, prp2, prp3, psp1, psp2, psp3, rdp1, rdp2, rdp3, sup1, sup2, sup3, udp1, udp2, udp3. Source record: https://zenodo.org/records/4039550.
+References
+----------
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+
+In preparation
+
+## Citation and contact
+
+Nadica Miljković, Milica S. Isaković. "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions". https://zenodo.org/records/4039550. This deposit is a signal-identical BIDS conversion of that release.
+
+## Conversion
+
+Converted to BIDS-compliant files (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values.
+
+## Licence and ethics status (2026-12-04)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: not stated in the source metadata converted here.
+
+## At a glance
+
+- 10 participant(s); task(s): 3fp1, 3fp2, 3fp3, exp1, exp2, exp3, flp1, flp2, flp3, ppp1, ppp2, ppp3, prp1, prp2, prp3, psp1, psp2, psp3, rdp1, rdp2, rdp3, sup1, sup2, sup3, udp1, udp2, udp3 (conversion is signal-identical; details in Conversion above).

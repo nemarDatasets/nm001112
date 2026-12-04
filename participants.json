@@ -1,0 +1,8 @@
+{
+  "source_id": {
+    "Description": "Original participant folder label (ID1..ID10)"
+  },
+  "recordings": {
+    "Description": "Number of task-position sEMG recordings available"
+  }
+}

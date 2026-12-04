@@ -1,0 +1,32 @@
+{
+  "Name": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Nadica Miljković",
+    "Milica S. Isaković"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/4039550",
+    "https://doi.org/10.1016/j.bspc.2020.102292"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/4039550",
+      "DOI": "10.5281/zenodo.4039550"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki."
+  ]
+}

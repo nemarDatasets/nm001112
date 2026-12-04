@@ -1,0 +1,20 @@
+{
+  "TaskName": "prp1",
+  "Manufacturer": "Biosemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 98.575,
+  "RecordingType": "continuous",
+  "EMGReference": "Not specified in source metadata",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "8-channel forearm surface EMG array at electrode array position P1 (1000x hardware amplification).",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Forearm pronation (PR) with 10+ repetitions recorded at forearm electrode array position P1."
+}
