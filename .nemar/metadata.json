@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Surface electromyogram (sEMG) recordings from the forearm of 10 healthy participants performing nine hand movements. Signals were acquired with an electrode array placed in three different positions, so that the effect of electrode placement on hand movement recognition can be studied. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
-  "methods_description": "sEMG was recorded from the forearm using an electrode array at three positions while participants performed nine hand movements. All volunteers gave informed consent, and the study followed the University of Belgrade Code of Ethics and the Declaration of Helsinki. The original recordings were converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "Surface electromyogram (sEMG) recordings from the forearm of 10 healthy participants performing nine hand movements. Signals were acquired with an electrode array placed in three different positions, so that the effect of electrode placement on hand movement recognition can be studied. This BIDS deposit converts the text files of the Zenodo release (version 1) to BDF, with values divided by the amplifier gain of 1000.",
+  "methods_description": "sEMG was recorded from the forearm using an electrode array at three positions while participants performed nine hand movements. All volunteers gave informed consent, and the study followed the University of Belgrade Code of Ethics and the Declaration of Helsinki. The text recordings were converted to BIDS BDF files with MNE-BIDS after dividing the values by the amplifier gain of 1000; the source does not state the unit of the values.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {

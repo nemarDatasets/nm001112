@@ -1,6 +1,6 @@
 {
   "TaskName": "prp3",
-  "Manufacturer": "Biosemi",
+  "Manufacturer": "Biovision",
   "PowerLineFrequency": 50,
   "SamplingFrequency": 1000.0,
   "SoftwareFilters": "n/a",
