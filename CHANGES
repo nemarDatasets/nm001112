@@ -1,2 +1,6 @@
+1.0.1 2026-12-05
+  - release re-verified against the validator, identifier screen and licence check; no content change.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-12-04
   - Converted zenodo:4039550 (Miljković & Isaković, 2020) 10-subject 8-channel forearm sEMG dataset (267 recordings across 9 movements x 3 array positions at 1000 Hz) into BIDS-EMG.
