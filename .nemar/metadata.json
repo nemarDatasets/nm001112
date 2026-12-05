@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Surface electromyogram (sEMG) recordings from the forearm of 10 healthy participants performing nine hand movements. Signals were acquired with an electrode array placed in three different positions, so that the effect of electrode placement on hand movement recognition can be studied. This BIDS deposit converts the text files of the Zenodo release (version 1) to BDF, with values divided by the amplifier gain of 1000.",
-  "methods_description": "sEMG was recorded from the forearm using an electrode array at three positions while participants performed nine hand movements. All volunteers gave informed consent, and the study followed the University of Belgrade Code of Ethics and the Declaration of Helsinki. The text recordings were converted to BIDS BDF files with MNE-BIDS after dividing the values by the amplifier gain of 1000; the source does not state the unit of the values.",
+  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing 9 hand and wrist movements, each at three positions of the electrode array. The dataset supports research on how electrode placement affects hand movement recognition. It is a BIDS-EMG conversion of the original Zenodo record, stored as BDF files sampled at 1000 Hz.",
+  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement, starting from a relaxed resting position. Source text files were divided by the amplifier gain and written to BDF with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,22 +21,24 @@
   },
   "keywords": [
     {
-      "term": "surface electromyography"
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "sEMG"
     },
     {
-      "term": "hand movements"
+      "term": "hand movement recognition"
     },
     {
       "term": "electrode placement"
     },
     {
-      "term": "gesture recognition"
+      "term": "forearm"
     },
     {
-      "term": "forearm"
+      "term": "BIDS-EMG"
     }
   ],
   "related_identifiers": [
@@ -59,11 +61,6 @@
       "identifier": "https://nemar.org/dataset/nm001112",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -76,11 +73,9 @@
   ],
   "formats": [
     ".bdf",
-    ".html",
     ".json",
-    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "69a728c7cfa81edc39889e4e18fd389b9d98ca65d511f244c5d3fb108a23a96d"
+  "source_hash": "c5053c30c754c109a58ff3e8d266c5f19db72db9f331b8325ace952d33fb308e"
 }
