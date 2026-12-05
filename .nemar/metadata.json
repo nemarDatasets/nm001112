@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
+  "description": "Surface electromyogram (sEMG) recordings from the forearm of 10 healthy participants performing nine hand movements. Signals were acquired with an electrode array placed in three different positions, so that the effect of electrode placement on hand movement recognition can be studied. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
+  "methods_description": "sEMG was recorded from the forearm using an electrode array at three positions while participants performed nine hand movements. All volunteers gave informed consent, and the study followed the University of Belgrade Code of Ethics and the Declaration of Helsinki. The original recordings were converted to BIDS with MNE-BIDS without altering signal values.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Nadica Miljković": {
       "orcid": "0000-0002-3933-6076",
@@ -14,6 +19,26 @@
       "orcid": "0000-0002-4353-8594"
     }
   },
+  "keywords": [
+    {
+      "term": "surface electromyography"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "hand movements"
+    },
+    {
+      "term": "electrode placement"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "forearm"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4039550",
@@ -41,14 +66,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "545 MB (268 files)"
   ],
@@ -60,29 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Surface electromyogram (sEMG) recordings from the forearm of 10 participants performing nine hand movements, with an electrode array placed at three different positions. The dataset supports research on how electrode (re)placement and feature set size affect hand movement recognition. This BIDS deposit is a signal-identical conversion of the original Zenodo release.",
-  "methods_description": "Forearm sEMG was recorded with an electrode array placed at three positions while participants performed nine hand movements, with repeated trials per movement and position. Volunteers gave informed consent, and the data were converted to BIDS with MNE-BIDS without altering signal values.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "sEMG"
-    },
-    {
-      "term": "hand movement recognition"
-    },
-    {
-      "term": "electrode placement"
-    },
-    {
-      "term": "forearm"
-    },
-    {
-      "term": "gesture classification"
-    }
-  ],
-  "source_hash": "a5d36fa2e867506202b444323a48d546c106c7860194005d5e744d1bb079440c"
+  "source_hash": "69a728c7cfa81edc39889e4e18fd389b9d98ca65d511f244c5d3fb108a23a96d"
 }
