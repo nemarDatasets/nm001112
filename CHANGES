@@ -1,6 +1,11 @@
+1.0.3 2026-12-11
+  - Pinned SourceDatasets Version "1" for Zenodo record 4039550 (10.5281/zenodo.4039550), normalized historical wording in CHANGES 1.0.2, and ensured .gitattributes.
+  - Preserved v1.0.2 README/sidecar fixes answering denial UID 221589 (consistent ethics statement from arXiv:2005.02105 / doi:10.1016/j.bspc.2020.102292, task-label key for 9 hand movements x 3 array positions, Biovision amplifier, and gain/padding documentation).
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - README rewritten. It no longer says that the source's ethics information is not stated: it quotes the article's ethics sentence, the same sentence that is in EthicsApprovals (from the preprint arXiv:2005.02105 of the article doi:10.1016/j.bspc.2020.102292).
-  - README now gives a key from task labels to the 9 hand movements and 3 electrode array positions, identifies the source version (Zenodo record 4039550, version 1, the only version), and lists the conversion changes (values divided by the gain 1000; 61 empty or malformed source values written as 0 and 23 values with a doubled decimal point read as numbers; whole-second BDF padding marked BAD_ACQ_SKIP) and omissions (explanatory videos, README.txt). It no longer calls the conversion signal-identical.
+  - README now gives a key from task labels to the 9 hand movements and 3 electrode array positions, identifies the source version (Zenodo record 4039550, version 1, the only version), and lists the conversion changes (values divided by the gain 1000; 61 empty or malformed source values written as 0 and 23 values with a doubled decimal point read as numbers; whole-second BDF padding marked BAD_ACQ_SKIP) and omissions (explanatory videos, README.txt). Removed inaccurate raw-unchanged wording from README.
   - channels.tsv: units n/a (the source does not state the unit of its values) and filter cutoffs n/a (not stated); descriptions give the source column and the scaling. Manufacturer in the EMG sidecars set to Biovision, the amplifier maker named in the article (it said Biosemi).
   - ReferencesAndLinks and HowToAcknowledge cite the version DOI, the article and its preprint.
   - Removed derivatives/neuralreport (an automated quality-control summary added during conversion, not part of the source).

@@ -14,7 +14,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.4039550",
     "https://doi.org/10.1016/j.bspc.2020.102292",
@@ -23,7 +23,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/4039550",
-      "DOI": "10.5281/zenodo.4039550"
+      "DOI": "10.5281/zenodo.4039550",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the dataset (Miljković, N. and Isaković, M.S., 2020, Zenodo, https://doi.org/10.5281/zenodo.4039550) and the article (Miljković, N. and Isaković, M.S., 2021, Biomedical Signal Processing and Control 64:102292, https://doi.org/10.1016/j.bspc.2020.102292), as the source record asks.",
