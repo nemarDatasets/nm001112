@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Eight-channel forearm surface electromyography (sEMG) recordings from 10 able-bodied adults performing 9 hand and wrist movements, each recorded at three positions of the electrode array. The dataset supports study of how electrode (re)placement affects hand movement recognition. This BIDS-EMG version was converted from the Zenodo record, giving 267 BDF recordings sampled at 1000 Hz.",
-  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement, starting from a relaxed resting position.",
+  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing nine hand movements, each at three positions of the electrode array. The dataset supports study of how electrode (re)placement affects hand movement recognition. This BIDS-EMG version was converted from the original Zenodo record, with recordings stored as BDF files sampled at 1000 Hz.",
+  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement starting from a relaxed resting position.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -75,9 +75,11 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0b3d012684d791bdbd3249b863af150f8a44718d4b084811ea86bf6f73170e9d"
+  "source_hash": "10a7ae76e935911cfe8096c3867897e34c65ca1629042ed81278c49cb3b742b3"
 }
