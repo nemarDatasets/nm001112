@@ -1,3 +1,7 @@
+1.0.4 2026-12-11
+  - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
+  - Version set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-12-11
   - Pinned SourceDatasets Version "1" for Zenodo record 4039550 (10.5281/zenodo.4039550), normalized historical wording in CHANGES 1.0.2, and ensured .gitattributes.
   - Preserved v1.0.2 README/sidecar fixes answering denial UID 221589 (consistent ethics statement from arXiv:2005.02105 / doi:10.1016/j.bspc.2020.102292, task-label key for 9 hand movements x 3 array positions, Biovision amplifier, and gain/padding documentation).
