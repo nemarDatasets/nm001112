@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}

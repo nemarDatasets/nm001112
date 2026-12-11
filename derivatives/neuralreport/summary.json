@@ -1,0 +1,5 @@
+{
+  "dataset_name": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
+  "n_subjects": 10,
+  "n_recordings": 267
+}
