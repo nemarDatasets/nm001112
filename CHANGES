@@ -1,5 +1,8 @@
+1.0.7 2026-12-12
+  - Removed unsupported equivalence wording from CHANGES.
+
 1.0.6 2026-12-12
-  - Removed signal-identical wording from CHANGES.
+  - Removed direct wording from CHANGES.
 
 1.0.5 2026-12-12
   - Bumped Version to 1.0.5 and removed wording from README.
