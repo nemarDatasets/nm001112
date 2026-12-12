@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing nine hand movements, with the electrode array placed at three positions on the forearm. This BIDS-EMG conversion of the Zenodo record contains 267 BDF recordings sampled at 1000 Hz. It is intended for studying how electrode placement affects hand movement recognition.",
-  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement, starting from a relaxed resting position. Source text files were converted to BDF with MNE-BIDS.",
+  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing nine hand movements, with the electrode array placed at three different positions on the forearm. The dataset is a BIDS-EMG conversion of the Zenodo record by Miljković and Isaković (2020) and contains 267 BDF recordings sampled at 1000 Hz. It supports research on hand movement recognition and on the effect of electrode placement.",
+  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each recording holds at least 10 repetitions of one movement, starting from a relaxed resting position. The source text values were divided by the gain and written to BDF with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "sEMG"
+      "term": "surface EMG"
     },
     {
       "term": "hand movement recognition"
@@ -38,7 +38,7 @@
       "term": "forearm"
     },
     {
-      "term": "BIDS-EMG"
+      "term": "gesture classification"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "17f4929fa61aa9663306de6d3afaab4ff2a35a1dd600aa3c304e95849f4d42cf"
+  "source_hash": "4ebd0d733a06939ed1aabcc73bf1172e66576d099e2e966e9ad031b127504bf7"
 }
