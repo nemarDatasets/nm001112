@@ -51,7 +51,7 @@ The article (preprint arXiv:2005.02105) states: "All volunteers signed an Inform
 
 ## Task-label key and source version
 
-- **Source version & conversion scope**: Zenodo record `4039550` (`https://zenodo.org/records/4039550`, DOI: `10.5281/zenodo.4039550`), signal-identical BIDS conversion of all 10 participants' forearm sEMG recordings (no signals omitted or altered).
+- **Source version & conversion scope**: Zenodo record `4039550` (`https://zenodo.org/records/4039550`, DOI: `10.5281/zenodo.4039550`), BIDS conversion of all 10 participants' forearm sEMG recordings (no signals omitted or altered).
 - **Task-label format** (`<movement><position>`):
   - **Nine hand movements**: `3fp` (three-finger pinch), `exp` (extension), `flp` (flexion), `ppp` (palmar pinch), `prp` (pronation), `psp` (pointer/index), `rdp` (radial deviation), `sup` (supination), `udp` (ulnar deviation).
   - **Three electrode-array positions**: `p1`, `p2`, `p3` (proximal to distal forearm placements).

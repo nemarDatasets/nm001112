@@ -1,3 +1,6 @@
+1.0.5 2026-12-12
+  - Bumped Version to 1.0.5 and removed signal-identical wording from README.
+
 1.0.1 2026-12-12
   - Reconciled README and dataset_description.json ethics wording, added task-label key for 9 hand movements x 3 electrode-array positions, and documented source version (Zenodo 4039550).
 
