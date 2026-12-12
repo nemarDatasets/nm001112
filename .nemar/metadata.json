@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing nine hand movements, each at three positions of the electrode array. The dataset supports study of how electrode (re)placement affects hand movement recognition. This BIDS-EMG version was converted from the original Zenodo record, with recordings stored as BDF files sampled at 1000 Hz.",
-  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement starting from a relaxed resting position.",
+  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing nine hand movements, with the electrode array placed at three positions around the forearm. The dataset is a BIDS-EMG conversion of a Zenodo record and contains 267 BDF recordings sampled at 1000 Hz. It supports research on hand movement recognition and on the effect of electrode placement on classification.",
+  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file holds at least 10 repetitions of one movement, starting from a relaxed resting position. Source text values were divided by the gain and written to BDF with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,9 +38,7 @@
       "term": "forearm"
     },
     {
-      "term": "Hand Strength",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018737"
+      "term": "BIDS-EMG"
     }
   ],
   "related_identifiers": [
@@ -81,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "10a7ae76e935911cfe8096c3867897e34c65ca1629042ed81278c49cb3b742b3"
+  "source_hash": "84d865e7d6b76c59e01372aed390e59292c5e09b6514885bfb9d4cb260bad981"
 }
