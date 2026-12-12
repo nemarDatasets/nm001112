@@ -1,3 +1,6 @@
+1.0.1 2026-12-12
+  - Reconciled README and dataset_description.json ethics wording, added task-label key for 9 hand movements x 3 electrode-array positions, and documented source version (Zenodo 4039550).
+
 1.0.4 2026-12-11
   - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
   - Version set to 1.0.4 (was 1.0.3).

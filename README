@@ -48,3 +48,10 @@ Positions `p1`, `p2`, `p3` are the three recording positions of the electrode ar
 ## Ethics
 
 The article (preprint arXiv:2005.02105) states: "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki." The same sentence is recorded in `EthicsApprovals`. Neither the record nor the article names an approving committee or an approval number.
+
+## Task-label key and source version
+
+- **Source version & conversion scope**: Zenodo record `4039550` (`https://zenodo.org/records/4039550`, DOI: `10.5281/zenodo.4039550`), signal-identical BIDS conversion of all 10 participants' forearm sEMG recordings (no signals omitted or altered).
+- **Task-label format** (`<movement><position>`):
+  - **Nine hand movements**: `3fp` (three-finger pinch), `exp` (extension), `flp` (flexion), `ppp` (palmar pinch), `prp` (pronation), `psp` (pointer/index), `rdp` (radial deviation), `sup` (supination), `udp` (ulnar deviation).
+  - **Three electrode-array positions**: `p1`, `p2`, `p3` (proximal to distal forearm placements).
