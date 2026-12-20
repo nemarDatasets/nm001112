@@ -1,11 +1,11 @@
-participant_id	source_id	recordings
-sub-01	ID1	27
-sub-02	ID2	27
-sub-03	ID3	27
-sub-04	ID4	27
-sub-05	ID5	27
-sub-06	ID6	27
-sub-07	ID7	24
-sub-08	ID8	27
-sub-09	ID9	27
-sub-10	ID10	27
+participant_id	recordings
+sub-01	27
+sub-02	27
+sub-03	27
+sub-04	27
+sub-05	27
+sub-06	27
+sub-07	24
+sub-08	27
+sub-09	27
+sub-10	27
