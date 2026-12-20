@@ -32,7 +32,7 @@ Positions `p1`, `p2`, `p3` are the three recording positions of the electrode ar
 
 ## What is in this dataset
 
-- 10 participants, `sub-01` to `sub-10` = source folders `ID1` to `ID10` (`source_id` in `participants.tsv`).
+- 10 participants, `sub-01` to `sub-10` = source folders `ID1` to `ID10`.
 - 267 BDF recordings: 27 per participant (9 movements x 3 positions), except `sub-07` with 24, because, as the record states, the three wrist-extension (EX) recordings of ID7 were corrupted.
 - 8 EMG channels per recording, `EMG1` to `EMG8` = source columns CH1 to CH8, 1000 Hz. 6.58 h in total (sum of `RecordingDuration`).
 - There are no event files: the source text files contain no repetition markers.
