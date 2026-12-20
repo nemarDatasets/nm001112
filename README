@@ -47,7 +47,7 @@ Positions `p1`, `p2`, `p3` are the three recording positions of the electrode ar
 
 ## Ethics
 
-The article (preprint arXiv:2005.02105) states: "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki." `EthicsApprovals` paraphrases this statement. Neither the record nor the article names an approving committee or an approval number.
+The article (preprint arXiv:2005.02105) states: "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki." `EthicsApprovals` quotes this statement verbatim. Neither the record nor the article names an approving committee or an approval number.
 
 ## Task-label key and source version
 
@@ -55,3 +55,9 @@ The article (preprint arXiv:2005.02105) states: "All volunteers signed an Inform
 - **Task-label format** (`<movement><position>`, for example `3fp1`):
   - **Nine hand movements**: `ps` (spherical power grasp), `3f` (three finger sphere grasp), `pp` (two finger prismatic grasp), `fl` (wrist flexion), `ex` (wrist extension), `rd` (radial deviation), `ud` (ulnar deviation), `pr` (pronation), `su` (supination).
   - **Three electrode-array positions**: `p1`, `p2`, `p3` (the three recording positions of the electrode array, P1, P2 and P3, described in the article).
+
+## File organization
+
+- `dataset_description.json`, `CHANGES`, `LICENSE`, `README`, `participants.tsv`, `participants.json`: BIDS root metadata, official CC-BY-4.0 license text, and participant table (`sub-01` through `sub-10`).
+- `sub-XX/sub-XX_scans.tsv` and `sub-XX/emg/`: Per-subject BIDS-EMG directories holding 267 `.bdf` recordings (8 EMG channels per recording at 1000 Hz) with `*_emg.json` and `*_channels.tsv` sidecars (no `*_events.tsv` files are present).
+- `derivatives/neuralreport/`: Automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `report.html`, `summary.json`) generated during curation, not part of the upstream Zenodo release.

@@ -14,7 +14,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.4039550",
     "https://doi.org/10.1016/j.bspc.2020.102292",
@@ -29,6 +29,6 @@
   ],
   "HowToAcknowledge": "Please cite the dataset (Miljkovi\u0107, N. and Isakovi\u0107, M.S., 2020, Zenodo, https://doi.org/10.5281/zenodo.4039550) and the article (Miljkovi\u0107, N. and Isakovi\u0107, M.S., 2021, Biomedical Signal Processing and Control 64:102292, https://doi.org/10.1016/j.bspc.2020.102292), as the source record asks.",
   "EthicsApprovals": [
-    "Written informed consent was obtained from all participants under the University of Belgrade ethics framework (no separate approval body reference number was stated in the source record)."
+    "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki. (arXiv:2005.02105 / doi:10.1016/j.bspc.2020.102292)"
   ]
 }
