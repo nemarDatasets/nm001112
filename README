@@ -16,6 +16,8 @@ Eight-channel forearm surface EMG of 10 able-bodied adults performing 9 hand mov
 
 Each recording is one movement at one electrode array position. The BIDS task label is the source movement code followed by the position code, in lower case (source file `ID<n>_<movement>_<position>.txt` -> `task-<movement><position>`), for example `ID1_3F_P1.txt` -> `sub-01_task-3fp1_emg.bdf`.
 
+Source version: Zenodo record `4039550`, version `v1` (`https://zenodo.org/records/4039550`, DOI: `10.5281/zenodo.4039550`). This conversion covers all 10 subjects and their available forearm sEMG recordings. See [Conversion and what changed](#conversion-and-what-changed) for the conversion notes.
+
 | Code | Movement (record wording) |
 |---|---|
 | `ps` | spherical power grasp (PS) |
@@ -48,13 +50,6 @@ Positions `p1`, `p2`, `p3` are the three recording positions of the electrode ar
 ## Ethics
 
 The article (preprint arXiv:2005.02105) states: "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki." `EthicsApprovals` quotes this statement verbatim. Neither the record nor the article names an approving committee or an approval number.
-
-## Task-label key and source version
-
-- **Source version & conversion scope**: Zenodo record `4039550` (`https://zenodo.org/records/4039550`, DOI: `10.5281/zenodo.4039550`), BIDS conversion of all 10 participants' forearm sEMG recordings (see Conversion and what changed for every alteration).
-- **Task-label format** (`<movement><position>`, for example `3fp1`):
-  - **Nine hand movements**: `ps` (spherical power grasp), `3f` (three finger sphere grasp), `pp` (two finger prismatic grasp), `fl` (wrist flexion), `ex` (wrist extension), `rd` (radial deviation), `ud` (ulnar deviation), `pr` (pronation), `su` (supination).
-  - **Three electrode-array positions**: `p1`, `p2`, `p3` (the three recording positions of the electrode array, P1, P2 and P3, described in the article).
 
 ## File organization
 
