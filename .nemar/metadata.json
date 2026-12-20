@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing nine hand movements, with the electrode array placed at three different positions on the forearm. The dataset is a BIDS-EMG conversion of the Zenodo record by Miljković and Isaković (2020) and contains 267 BDF recordings sampled at 1000 Hz. It supports research on hand movement recognition and on the effect of electrode placement.",
-  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each recording holds at least 10 repetitions of one movement, starting from a relaxed resting position. The source text values were divided by the gain and written to BDF with MNE-BIDS.",
+  "description": "Eight-channel forearm surface electromyogram (sEMG) recordings from 10 able-bodied adults performing nine hand movements, each recorded at three positions of the electrode array. Signals were sampled at 1000 Hz with 16-bit resolution. The data support research on hand movement recognition and on how electrode placement affects it. This is a BIDS conversion of a Zenodo record.",
+  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement, starting from a relaxed resting position. Source text files were converted to BDF with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "surface EMG"
+      "term": "sEMG"
     },
     {
       "term": "hand movement recognition"
@@ -38,7 +38,9 @@
       "term": "forearm"
     },
     {
-      "term": "gesture classification"
+      "term": "Gestures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005868"
     }
   ],
   "related_identifiers": [
@@ -79,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4ebd0d733a06939ed1aabcc73bf1172e66576d099e2e966e9ad031b127504bf7"
+  "source_hash": "f2e78178e0f6f0e91a43ce3f71fceee1bd159170d1be8d514c3b38c25ad40c75"
 }
