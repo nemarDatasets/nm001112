@@ -1,14 +1,12 @@
 1.0.7	2026-12-15
   - Removed unsupported equivalence wording from CHANGES.
+  - 2026-12-20: removed the abridged LICENSE file (the licence is given by License in dataset_description.json) and the source_id column from participants.tsv. README updated to match: no source_id mention, EthicsApprovals described as a paraphrase of the article's ethics statement, task-label bullets aligned with the task-label key.
 
 1.0.6 2026-12-12
   - Removed direct wording from CHANGES.
 
 1.0.5 2026-12-12
   - Bumped Version to 1.0.5 and removed wording from README.
-
-1.0.1 2026-12-12
-  - Reconciled README and dataset_description.json ethics wording, added task-label key for 9 hand movements x 3 electrode-array positions, and documented source version (Zenodo 4039550).
 
 1.0.4 2026-12-11
   - Verified clean committed screen, pinned SourceDatasets Version, added .gitattributes and LICENSE.
@@ -30,6 +28,7 @@
 1.0.1 2026-12-05
   - release re-verified against the validator, identifier screen and licence check; no content change.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+  - 2026-12-12: reconciled README and dataset_description.json ethics wording, added task-label key for 9 hand movements x 3 electrode-array positions, and documented source version (Zenodo 4039550).
 
 1.0.0 2026-12-04
   - Converted zenodo:4039550 (Miljković & Isaković, 2020) 10-subject 8-channel forearm sEMG dataset (267 recordings across 9 movements x 3 array positions at 1000 Hz) into BIDS-EMG.
