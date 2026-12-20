@@ -47,7 +47,7 @@ Positions `p1`, `p2`, `p3` are the three recording positions of the electrode ar
 
 ## Ethics
 
-The article (preprint arXiv:2005.02105) states: "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki." The same sentence is recorded in `EthicsApprovals`. Neither the record nor the article names an approving committee or an approval number.
+The article (preprint arXiv:2005.02105) states: "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki." `EthicsApprovals` paraphrases this statement. Neither the record nor the article names an approving committee or an approval number.
 
 ## Task-label key and source version
 
