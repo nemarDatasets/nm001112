@@ -52,6 +52,6 @@ The article (preprint arXiv:2005.02105) states: "All volunteers signed an Inform
 ## Task-label key and source version
 
 - **Source version & conversion scope**: Zenodo record `4039550` (`https://zenodo.org/records/4039550`, DOI: `10.5281/zenodo.4039550`), BIDS conversion of all 10 participants' forearm sEMG recordings (no signals omitted or altered).
-- **Task-label format** (`<movement><position>`):
-  - **Nine hand movements**: `3fp` (three-finger pinch), `exp` (extension), `flp` (flexion), `ppp` (palmar pinch), `prp` (pronation), `psp` (pointer/index), `rdp` (radial deviation), `sup` (supination), `udp` (ulnar deviation).
-  - **Three electrode-array positions**: `p1`, `p2`, `p3` (proximal to distal forearm placements).
+- **Task-label format** (`<movement><position>`, for example `3fp1`):
+  - **Nine hand movements**: `ps` (spherical power grasp), `3f` (three finger sphere grasp), `pp` (two finger prismatic grasp), `fl` (wrist flexion), `ex` (wrist extension), `rd` (radial deviation), `ud` (ulnar deviation), `pr` (pronation), `su` (supination).
+  - **Three electrode-array positions**: `p1`, `p2`, `p3` (the three recording positions of the electrode array, P1, P2 and P3, described in the article).
