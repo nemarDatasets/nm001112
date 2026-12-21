@@ -3,8 +3,8 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Nadica Miljkovi\u0107",
-    "Milica S. Isakovi\u0107"
+    "Nadica Miljković",
+    "Milica S. Isaković"
   ],
   "GeneratedBy": [
     {
@@ -27,8 +27,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the dataset (Miljkovi\u0107, N. and Isakovi\u0107, M.S., 2020, Zenodo, https://doi.org/10.5281/zenodo.4039550) and the article (Miljkovi\u0107, N. and Isakovi\u0107, M.S., 2021, Biomedical Signal Processing and Control 64:102292, https://doi.org/10.1016/j.bspc.2020.102292), as the source record asks.",
+  "HowToAcknowledge": "Please cite the dataset (Miljković, N. and Isaković, M.S., 2020, Zenodo, https://doi.org/10.5281/zenodo.4039550) and the article (Miljković, N. and Isaković, M.S., 2021, Biomedical Signal Processing and Control 64:102292, https://doi.org/10.1016/j.bspc.2020.102292), as the source record asks.",
   "EthicsApprovals": [
     "All volunteers signed an Informed Consent and the study was performed in compliance with the Code of Ethics of the University of Belgrade, which provides guidelines for studies involving human beings and is in accordance with the Declaration of Helsinki. (arXiv:2005.02105 / doi:10.1016/j.bspc.2020.102292)"
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001112"
 }
