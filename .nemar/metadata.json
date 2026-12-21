@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Surface electromyogram (sEMG) dataset recorded from forearm for 9 hand movements and three electrode array positions",
-  "description": "Eight-channel forearm surface electromyography (sEMG) recorded from 10 able-bodied adults performing 9 hand movements, each at three positions of the electrode array. The dataset supports study of electrode placement effects and hand movement recognition. This is a BIDS-EMG conversion of the original Zenodo record, comprising 267 BDF recordings sampled at 1000 Hz.",
-  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement starting from a relaxed resting position.",
+  "description": "Eight-channel surface electromyogram (sEMG) recordings from the forearm of 10 able-bodied adults performing 9 hand movements, including grasps, wrist flexion and extension, deviations, pronation and supination. Each movement was recorded at three positions of the electrode array to study the effect of electrode (re)placement on hand movement recognition. The data were converted to BIDS-EMG from the original Zenodo record.",
+  "methods_description": "Eight circular Ag/AgCl surface electrode pairs were placed around the forearm of the dominant arm of 10 healthy volunteers. Signals were amplified with a gain of 1000 and sampled at 1000 Hz with 16-bit resolution. Each file contains at least 10 repetitions of one movement starting from a relaxed resting position, recorded at three electrode array positions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "hand movements"
     },
     {
-      "term": "electrode placement"
+      "term": "forearm"
     },
     {
-      "term": "forearm"
+      "term": "electrode placement"
     },
     {
       "term": "movement recognition"
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3ebd2c3b6ab13fd557ac63054b42f023bd352f46ec2b45eb5d10cf7a152765aa"
+  "source_hash": "6836b082c84c2671466d0d0e4761e236c5f55515ea3f3cc46cfa04f5d27e5740"
 }
